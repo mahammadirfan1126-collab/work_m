@@ -1,0 +1,16 @@
+.venv/
+build/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Keep the single-file executable, but ignore PyInstaller's folder build.
+dist/*
+!dist/
+!dist/*.exe
+
+# Local editor and OS files
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
